@@ -1,0 +1,79 @@
+{
+ "slug": "congress-returns-dec-11-shutdown-deadline-iran-war-350-billion-november-2026",
+ "date": "NOV 30, 2026",
+ "kicker": "CONGRESS • THE WHITE HOUSE",
+ "headline": [
+  "11 DAYS TO",
+  "AVOID A FOURTH",
+  "SHUTDOWN."
+ ],
+ "accent_line": "IRAN IS THE SNAG.",
+ "hook": [
+  "Funding runs out Dec. 11. The White House wants $350B more for defense.",
+  "Many Democrats want limits on Iran war money. 60 Senate votes are needed."
+ ],
+ "cta": "The money, the math, the deadline →",
+ "hero_title": [
+  "11 days to avoid",
+  "a fourth shutdown."
+ ],
+ "hero_sub": "Days of each funding lapse under Trump, 2018-2026. A fourth of his second term would start Dec. 12 (IVN; Latin Times)",
+ "data": {
+  "title": [
+   "SHUTDOWNS UNDER",
+   "TRUMP, IN DAYS"
+  ],
+  "subtitle": "Length of each federal funding lapse in Trump's second term, plus his first term's longest.",
+  "bars": [
+   [
+    "2018-19",
+    35,
+    "35",
+    false
+   ],
+   [
+    "FALL 2025",
+    43,
+    "43",
+    false
+   ],
+   [
+    "JAN-FEB '26",
+    4,
+    "4",
+    false
+   ],
+   [
+    "DHS ONLY*",
+    76,
+    "76",
+    true
+   ],
+   [
+    "DEC 12?",
+    6,
+    "?",
+    false
+   ]
+  ],
+  "unit_note": "*Feb.-Apr. 2026 lapse hit Homeland Security only. 2018-19 was partial",
+  "callouts": [
+   [
+    "$47.1B",
+    "Pentagon's Iran war cost estimate, thru Oct. 16"
+   ],
+   [
+    "$69B",
+    "Of Trump's $350B ask that's in the GOP defense bill"
+   ]
+  ],
+  "source": "IVN; Latin Times; Al Jazeera; Pentagon via KUTV; Reuters"
+ },
+ "hero_labels": [
+  "'18-19",
+  "'25",
+  "'26",
+  "DHS",
+  "DEC?"
+ ]
+}
