@@ -1,0 +1,65 @@
+{
+ "slug": "schumer-beats-van-hollen-38-12-senate-democratic-leader-december-2026",
+ "date": "DEC 1, 2026",
+ "kicker": "CONGRESS • THE SENATE",
+ "headline": [
+  "SCHUMER KEEPS",
+  "THE GAVEL,",
+  "38 TO 12."
+ ],
+ "accent_line": "A RARE CONTEST.",
+ "hook": [
+  "Senate Democrats picked Schumer over Van Hollen by secret ballot.",
+  "He'll lead a 56-44 majority in January. 12 backed Van Hollen."
+ ],
+ "cta": "The vote math and the poll gap →",
+ "hero_title": [
+  "Schumer keeps",
+  "the gavel, 38 to 12."
+ ],
+ "hero_sub": "How the 56-member Senate Democratic caucus voted, Dec. 1, 2026 (AP; Al Jazeera)",
+ "data": {
+  "title": [
+   "HOW THE 56-SEAT",
+   "CAUCUS VOTED"
+  ],
+  "subtitle": "Senate Democratic leader race, secret ballot, Dec. 1, 2026.",
+  "bars": [
+   [
+    "SCHUMER",
+    38,
+    "38",
+    true
+   ],
+   [
+    "VAN HOLLEN",
+    12,
+    "12",
+    false
+   ],
+   [
+    "NOT COUNTED*",
+    6,
+    "6",
+    false
+   ]
+  ],
+  "unit_note": "*2 absent; 4 present, write-in or no vote (AP). Tally via sources, not official",
+  "callouts": [
+   [
+    "40% vs 19%",
+    "Dem voters: Van Hollen vs Schumer (YouGov, Nov.)"
+   ],
+   [
+    "9 seats",
+    "Flipped Nov. 3, most in a midterm since 1958"
+   ]
+  ],
+  "source": "AP; Al Jazeera; CBS News; AP via PBS"
+ },
+ "hero_labels": [
+  "38",
+  "12",
+  "6"
+ ]
+}
