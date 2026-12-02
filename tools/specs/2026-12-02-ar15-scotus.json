@@ -1,0 +1,72 @@
+{
+ "slug": "supreme-court-ar-15-bans-11-states-common-use-december-2026",
+ "date": "DEC 2, 2026",
+ "kicker": "THE COURTS • SECOND AMENDMENT",
+ "headline": [
+  "AR-15 BANS",
+  "GO BEFORE",
+  "THE JUSTICES."
+ ],
+ "accent_line": "11 STATES + D.C.",
+ "hook": [
+  "The Supreme Court heard 2.5 hours on Cook County's and Connecticut's bans.",
+  "The test: are the rifles in \"common use\"? A ruling is due by summer."
+ ],
+ "cta": "The data both sides cite →",
+ "hero_title": [
+  "AR-15 bans go",
+  "before the justices."
+ ],
+ "hero_sub": "Share of U.S. adults who favor banning assault rifles (Gallup)",
+ "data": {
+  "title": [
+   "SUPPORT FOR A BAN",
+   "HAS SLIPPED"
+  ],
+  "subtitle": "% of U.S. adults who favor banning assault rifles (Gallup).",
+  "bars": [
+   [
+    "2019",
+    61,
+    "61%",
+    false
+   ],
+   [
+    "2022",
+    55,
+    "55%",
+    false
+   ],
+   [
+    "2024",
+    52,
+    "52%",
+    false
+   ],
+   [
+    "2026",
+    54,
+    "54%",
+    true
+   ]
+  ],
+  "unit_note": "Oct. 2026 poll: n=1,200, ±4 pts. 44% oppose a ban.",
+  "callouts": [
+   [
+    "3%",
+    "of 2024 gun murders with known gun type: rifles (FBI via Pew)"
+   ],
+   [
+    "~1 in 3",
+    "public mass shootings involve an assault weapon (RAND est.)"
+   ]
+  ],
+  "source": "Gallup; Pew Research (FBI data); RAND"
+ },
+ "hero_labels": [
+  "2019",
+  "2022",
+  "2024",
+  "2026"
+ ]
+}
