@@ -1,0 +1,65 @@
+{
+ "slug": "trump-signs-permitting-overhaul-249-176-house-vote-december-2026",
+ "date": "DEC 3, 2026",
+ "kicker": "THE WHITE HOUSE • ENERGY",
+ "headline": [
+  "TRUMP SIGNS",
+  "THE PERMITTING",
+  "OVERHAUL."
+ ],
+ "accent_line": "46 DEMS SAID YES",
+ "hook": [
+  "The House passed it 249-176 on Tuesday; the Senate, 62-33 in November.",
+  "Lawsuit windows shrink to 150 days. Now agencies start writing the rules."
+ ],
+ "cta": "Who voted for it, by the numbers →",
+ "hero_title": [
+  "Trump signs the",
+  "permitting overhaul."
+ ],
+ "hero_sub": "Share of Democrats voting yes on permitting bills (House and Senate roll calls)",
+ "data": {
+  "title": [
+   "DEMOCRATS SPLIT,",
+   "BUT MORE SAID YES"
+  ],
+  "subtitle": "Share of Democrats voting yes on the last three permitting votes in Congress.",
+  "bars": [
+   [
+    "House '25",
+    5.3,
+    "5%",
+    false
+   ],
+   [
+    "Senate '26",
+    32.6,
+    "33%",
+    false
+   ],
+   [
+    "House '26",
+    21.8,
+    "22%",
+    true
+   ]
+  ],
+  "unit_note": "House '25 = SPEED Act (11 of 206). Senate: 15 of 46. House '26: 46 of 211.",
+  "callouts": [
+   [
+    "249–176",
+    "final House vote; 46 Democrats voted yes"
+   ],
+   [
+    "$1.5T",
+    "investment claim by the White House; no official score"
+   ]
+  ],
+  "source": "CBS News; Axios; Roll Call; E&E News. Shares are DTM calculations."
+ },
+ "hero_labels": [
+  "SPEED",
+  "Senate",
+  "House"
+ ]
+}
