@@ -1,0 +1,72 @@
+{
+ "slug": "november-jobs-report-payrolls-fall-6000-revisions-78000-december-2026",
+ "date": "DEC 4, 2026",
+ "kicker": "ECONOMY • JOBS REPORT",
+ "headline": [
+  "PAYROLLS FELL",
+  "6,000 IN",
+  "NOVEMBER."
+ ],
+ "accent_line": "−78K IN REVISIONS",
+ "hook": [
+  "Forecasters expected about 90,000. Yet unemployment dipped to 4.0%.",
+  "Two surveys, two stories, and a pay fight with a hole in the data."
+ ],
+ "cta": "What both sides get right, by the numbers →",
+ "hero_title": [
+  "Payrolls fell 6,000.",
+  "Revisions cut 78,000."
+ ],
+ "hero_sub": "Payroll gains first reported vs. revised, thousands (BLS)",
+ "data": {
+  "title": [
+   "THE FALL WAS",
+   "WEAKER THAN IT LOOKED"
+  ],
+  "subtitle": "Monthly payroll gains as first reported and as revised Dec. 4, in thousands.",
+  "bars": [
+   [
+    "Sep first",
+    60,
+    "+60K",
+    false
+   ],
+   [
+    "Sep now",
+    3,
+    "+3K",
+    true
+   ],
+   [
+    "Oct first",
+    165,
+    "+165K",
+    false
+   ],
+   [
+    "Oct now",
+    144,
+    "+144K",
+    true
+   ]
+  ],
+  "unit_note": "Revisions: Sep −57K, Oct −21K. November first estimate: −6,000.",
+  "callouts": [
+   [
+    "−6,000",
+    "November payrolls vs. ~90,000 expected"
+   ],
+   [
+    "4.0%",
+    "unemployment, down from 4.1% in October"
+   ]
+  ],
+  "source": "Bureau of Labor Statistics; consensus as reported by StockTitan."
+ },
+ "hero_labels": [
+  "Sep 1st",
+  "now",
+  "Oct 1st",
+  "now"
+ ]
+}
