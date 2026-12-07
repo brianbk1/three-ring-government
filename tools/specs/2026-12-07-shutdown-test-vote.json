@@ -1,0 +1,64 @@
+{
+ "slug": "shutdown-4-days-senate-test-vote-iran-war-48-vs-70-billion-december-2026",
+ "date": "DEC 7, 2026",
+ "kicker": "CONGRESS • SHUTDOWN WATCH",
+ "headline": [
+  "SHUTDOWN",
+  "IN 4 DAYS?"
+ ],
+ "accent_line": "THE IRAN MATH",
+ "hook": [
+  "The Senate holds its first test vote tonight. It needs 60 votes; Republicans hold 53.",
+  "The money gap on the Iran war: about $48B vs. about $70B."
+ ],
+ "cta": "What both sides get right, by the numbers →",
+ "hero_title": [
+  "4 days. 60 votes.",
+  "A $22B gap on Iran."
+ ],
+ "hero_sub": "Iran war money on the table, billions of dollars (as reported)",
+ "data": {
+  "title": [
+   "THE IRAN MONEY GAP",
+   "IS ABOUT $22 BILLION"
+  ],
+  "subtitle": "Iran war funding figures in the shutdown talks, billions of dollars.",
+  "bars": [
+   [
+    "Pentagon est.",
+    47.1,
+    "$47.1B",
+    false
+   ],
+   [
+    "Duckworth open to",
+    48,
+    "~$48B",
+    false
+   ],
+   [
+    "Admin. request",
+    70,
+    "~$70B",
+    true
+   ]
+  ],
+  "unit_note": "Gap: ~$70B minus ~$48B (our math). Pentagon estimate through Oct. 16; others as reported.",
+  "callouts": [
+   [
+    "60",
+    "Senate votes needed; Republicans hold 53"
+   ],
+   [
+    "90–6",
+    "Senate vote for the current stopgap, Aug. 8"
+   ]
+  ],
+  "source": "Pentagon via TNND/KUTV; Jewish Insider; 2paragraphs; HNGN; Sen. Cramer."
+ },
+ "hero_labels": [
+  "DoD",
+  "Dem",
+  "Ask"
+ ]
+}
