@@ -1,0 +1,32 @@
+{
+ "slug": "shutdown-3-days-house-stopgap-march-19-trump-troop-threat-december-2026",
+ "date": "DEC 8, 2026",
+ "kicker": "CONGRESS • SHUTDOWN WATCH",
+ "headline": ["SHUTDOWN", "IN 3 DAYS?"],
+ "accent_line": "TWO PLANS",
+ "hook": [
+  "The House GOP offers a stopgap to March 19. The Senate is still chasing a bigger deal.",
+  "Trump says a shutdown would force U.S. troops out of Asia, Europe and Africa."
+ ],
+ "cta": "Where the troops are, by the numbers →",
+ "hero_title": ["3 days. Two plans.", "A troop threat."],
+ "hero_sub": "U.S. active-duty troops assigned, top 5 host countries, Sept. 2026 (DMDC)",
+ "data": {
+  "title": ["WHERE U.S. TROOPS", "ARE STATIONED ABROAD"],
+  "subtitle": "Active-duty personnel assigned, top 5 host countries, Sept. 2026.",
+  "bars": [
+   ["Japan", 56601, "56,601", true],
+   ["Germany", 37479, "37,479", false],
+   ["South Korea", 22332, "22,332", false],
+   ["Italy", 12919, "12,919", false],
+   ["U.K.", 10372, "10,372", false]
+  ],
+  "unit_note": "Top 5 total: 139,703 (our math). Assigned counts; rotational forces not included.",
+  "callouts": [
+   ["98 days", "House stopgap length, to March 19 (our math)"],
+   ["60 / 53", "Senate votes needed vs. GOP seats"]
+  ],
+  "source": "DMDC via Korea Herald; Trump via ABC News; House plan via The Hill, CBS."
+ },
+ "hero_labels": ["JPN", "DEU", "KOR", "ITA", "GBR"]
+}
