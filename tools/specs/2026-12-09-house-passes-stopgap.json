@@ -1,0 +1,31 @@
+{
+ "slug": "house-passes-stopgap-344-74-senate-stalls-again-shutdown-2-days-december-2026",
+ "date": "DEC 9, 2026",
+ "kicker": "CONGRESS • SHUTDOWN WATCH",
+ "headline": ["HOUSE PASSES", "STOPGAP 344–74"],
+ "accent_line": "SENATE STALLS",
+ "hook": [
+  "The House voted to fund the government to March 19. The Senate delayed its vote again.",
+  "Funding runs out Friday at midnight. Senate Democrats want Iran war limits first."
+ ],
+ "cta": "How the House voted, by the numbers →",
+ "hero_title": ["House: 344–74.", "Senate: stalled."],
+ "hero_sub": "House stopgap vote, Dec. 9, 2026. No votes by party per Washington Examiner.",
+ "data": {
+  "title": ["HOW THE HOUSE", "VOTED"],
+  "subtitle": "Stopgap to March 19, 2027. Passed Dec. 9 under suspension.",
+  "bars": [
+   ["Yes", 344, "344", true],
+   ["2/3 needed", 279, "279*", false],
+   ["No: Dems", 50, "50", false],
+   ["No: GOP", 24, "24", false]
+  ],
+  "unit_note": "*Two-thirds of 418 voting (our math). No-vote split per Washington Examiner.",
+  "callouts": [
+   ["60 / 53", "Senate votes needed vs. GOP seats"],
+   ["~$27B", "Extra defense money in House bill (our sum)"]
+  ],
+  "source": "House Appropriations; USA TODAY; Washington Examiner; Breaking Defense; ABC."
+ },
+ "hero_labels": ["YES", "2/3", "D NO", "R NO"]
+}
