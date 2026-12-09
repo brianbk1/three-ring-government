@@ -1,0 +1,31 @@
+{
+ "slug": "fed-hikes-despite-trump-pressure-signals-more-hikes-4-25-percent-december-2026",
+ "date": "DEC 9, 2026",
+ "kicker": "THE FED • INTEREST RATES",
+ "headline": ["TRUMP ASKED", "FOR A CUT."],
+ "accent_line": "THE FED HIKED.",
+ "hook": [
+  "Rates rise a quarter point to 4%–4.25%, the second hike this year.",
+  "And officials signal two more hikes in 2027, as reported."
+ ],
+ "cta": "The left's take, the right's take, the data →",
+ "hero_title": ["Trump asked for a cut.", "The Fed hiked."],
+ "hero_sub": "Midpoint of the Fed's target range, percent; 2027 is officials' median projection",
+ "data": {
+  "title": ["THE FED'S RATE PATH", "IS STILL GOING UP"],
+  "subtitle": "Midpoint of the federal funds target range, percent.",
+  "bars": [
+   ["Dec 2025", 3.625, "3.625%", false],
+   ["Sept 2026", 3.875, "3.875%", false],
+   ["Dec 2026", 4.125, "4.125%", true],
+   ["End-2027*", 4.6, "~4.6%*", false]
+  ],
+  "unit_note": "*Officials' median projection, as reported. Implies 2 more hikes in 2027.",
+  "callouts": [
+   ["12–0", "Vote to hike, despite Trump's push for a cut (as reported)"],
+   ["3.7%", "Consumer inflation, 12 months to Sept. (BLS)"]
+  ],
+  "source": "Federal Reserve; CBS News; GSM Global News; Yahoo Finance; BLS."
+ },
+ "hero_labels": ["2025", "Sept", "Now", "2027*"]
+}
