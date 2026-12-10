@@ -1,0 +1,71 @@
+{
+ "slug": "senate-blocks-package-45-50-turns-to-house-stopgap-shutdown-1-day-december-2026",
+ "date": "DEC 10, 2026",
+ "kicker": "CONGRESS • SHUTDOWN WATCH",
+ "headline": [
+  "SENATE SINKS ITS",
+  "OWN BILL 45–50"
+ ],
+ "accent_line": "NEXT: HOUSE BILL",
+ "hook": [
+  "The Senate's big year-end package fell 15 votes short. Thune now turns to the House stopgap.",
+  "A key vote is set for Friday. Funding runs out at midnight."
+ ],
+ "cta": "How the Senate voted, by the numbers →",
+ "hero_title": [
+  "Senate: 45–50.",
+  "Next: House bill."
+ ],
+ "hero_sub": "Senate vote on the year-end package, Dec. 9, 2026. Party split is our tally.",
+ "data": {
+  "title": [
+   "HOW THE SENATE",
+   "VOTED"
+  ],
+  "subtitle": "Motion to start debate on the year-end package, Dec. 9.",
+  "bars": [
+   [
+    "Needed",
+    60,
+    "60",
+    false
+   ],
+   [
+    "Yes: GOP",
+    45,
+    "45",
+    true
+   ],
+   [
+    "No: Dems",
+    44,
+    "44",
+    false
+   ],
+   [
+    "No: GOP",
+    6,
+    "6*",
+    false
+   ]
+  ],
+  "unit_note": "*Includes Thune's procedural no. Party split is our tally.",
+  "callouts": [
+   [
+    "160",
+    "House Democrats who voted yes on the stopgap"
+   ],
+   [
+    "Mar 19",
+    "When the House stopgap runs out"
+   ]
+  ],
+  "source": "Anadolu; Roll Call; Unusual Whales; SignalData; Legis1."
+ },
+ "hero_labels": [
+  "NEED",
+  "R YES",
+  "D NO",
+  "R NO"
+ ]
+}
