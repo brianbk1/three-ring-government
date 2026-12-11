@@ -1,0 +1,47 @@
+{
+ "slug": "senate-advances-stopgap-85-14-rick-scott-daylight-saving-holdup-december-2026",
+ "date": "DEC 11, 2026",
+ "kicker": "CONGRESS • SHUTDOWN WATCH",
+ "headline": [
+  "SENATE ADVANCES",
+  "STOPGAP 85–14"
+ ],
+ "accent_line": "NEXT: THE CLOCK",
+ "hook": [
+  "34 Democrats joined 49 Republicans. Two days ago, the Senate's own package failed 45–50.",
+  "Sen. Rick Scott is holding up a quick final vote until he gets a daylight saving vote. Funding runs out at midnight."
+ ],
+ "cta": "How the Senate voted, by the numbers →",
+ "hero_title": [
+  "Senate: 85–14.",
+  "Next: the clock."
+ ],
+ "hero_sub": "Senate cloture vote on the House stopgap, Dec. 11, 2026. Party split is our tally.",
+ "data": {
+  "title": [
+   "HOW THE SENATE",
+   "VOTED"
+  ],
+  "subtitle": "Vote to end debate on the House stopgap, Dec. 11.",
+  "bars": [
+   ["Needed", 60, "60", false],
+   ["Yes: GOP", 49, "49", true],
+   ["Yes: D + I", 36, "36*", true],
+   ["No: Dems", 10, "10", false],
+   ["No: GOP", 4, "4", false]
+  ],
+  "unit_note": "*34 Democrats + 2 independents. Party split is our tally.",
+  "callouts": [
+   ["30 hrs", "Max debate left unless all 100 senators agree"],
+   ["Mar 19", "When the stopgap would run out"]
+  ],
+  "source": "U.S. Senate roll call 303; CDN; NPR."
+ },
+ "hero_labels": [
+  "NEED",
+  "R YES",
+  "D+I YES",
+  "D NO",
+  "R NO"
+ ]
+}
