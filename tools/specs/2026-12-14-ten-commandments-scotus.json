@@ -1,0 +1,64 @@
+{
+ "slug": "supreme-court-declines-ten-commandments-texas-louisiana-classrooms-december-2026",
+ "date": "DEC 14, 2026",
+ "kicker": "THE COURTS • SUPREME COURT",
+ "headline": [
+  "SCOTUS LETS THE",
+  "COMMANDMENTS"
+ ],
+ "accent_line": "STAY IN 2 STATES",
+ "hook": [
+  "The Supreme Court declined to hear challenges to Texas and Louisiana laws that require the Ten Commandments in classrooms.",
+  "No ruling on the merits, and no noted dissents. The lower courts split 9-8 and 11-7."
+ ],
+ "cta": "The votes, by the numbers →",
+ "hero_title": [
+  "A split country",
+  "on the displays."
+ ],
+ "hero_sub": "Share of U.S. adults who favor displaying the Ten Commandments in public school classrooms. Pew, April 2026.",
+ "data": {
+  "title": [
+   "WHO FAVORS THE",
+   "CLASSROOM DISPLAYS"
+  ],
+  "subtitle": "% of U.S. adults who favor it. Pew Research, April 6-12, 2026.",
+  "bars": [
+   [
+    "Republicans",
+    72,
+    "72%",
+    false
+   ],
+   [
+    "All adults",
+    50,
+    "50%",
+    true
+   ],
+   [
+    "Democrats",
+    30,
+    "30%",
+    false
+   ]
+  ],
+  "unit_note": "Includes leaners. 48% of all adults oppose. n=3,592.",
+  "callouts": [
+   [
+    "9-8",
+    "Fifth Circuit vote upholding Texas's law"
+   ],
+   [
+    "0",
+    "Noted dissents as the Supreme Court declined"
+   ]
+  ],
+  "source": "Pew Research; SCOTUSblog; Fox News; Louisiana Illuminator."
+ },
+ "hero_labels": [
+  "REP",
+  "ALL",
+  "DEM"
+ ]
+}
