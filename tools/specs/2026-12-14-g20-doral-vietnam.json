@@ -1,0 +1,64 @@
+{
+ "slug": "g20-miami-doral-summit-who-came-vietnam-deal-chair-statement-december-2026",
+ "date": "DEC 14, 2026",
+ "kicker": "THE WHITE HOUSE • G20 MIAMI",
+ "headline": [
+  "TRUMP OPENS THE",
+  "G20 AT HIS RESORT"
+ ],
+ "accent_line": "WHO'S MISSING",
+ "hook": [
+  "34 delegations at Doral. Putin joins by video, Saudi Arabia's crown prince is skipping and South Africa is barred.",
+  "Vietnam is set to cut tariffs on U.S. industrial goods to zero. The U.S. buys about 12 times what it sells there."
+ ],
+ "cta": "The summit, by the numbers →",
+ "hero_title": [
+  "G20 at Doral:",
+  "the Vietnam math."
+ ],
+ "hero_sub": "U.S. goods trade with Vietnam, 2025, $ billions. Exports are our calculation from Census data.",
+ "data": {
+  "title": [
+   "U.S.–VIETNAM",
+   "TRADE, 2025"
+  ],
+  "subtitle": "Goods, $ billions. Vietnam's zero tariffs apply to U.S. exports.",
+  "bars": [
+   [
+    "Imports",
+    193.8,
+    "$193.8B",
+    false
+   ],
+   [
+    "Deficit",
+    178.2,
+    "$178.2B",
+    true
+   ],
+   [
+    "Exports",
+    15.6,
+    "~$15.6B*",
+    false
+   ]
+  ],
+  "unit_note": "*Our calculation: imports minus deficit. Census basis.",
+  "callouts": [
+   [
+    "34",
+    "Delegations at the summit, as reported"
+   ],
+   [
+    "16→4",
+    "G20 working groups the U.S. kept (Particle)"
+   ]
+  ],
+  "source": "Census/BEA; Reuters; CBS Miami; ANI; Particle."
+ },
+ "hero_labels": [
+  "IMP",
+  "DEF",
+  "EXP"
+ ]
+}
