@@ -1,0 +1,40 @@
+{
+ "slug": "senate-advances-farm-bill-83-6-snap-cost-share-delay-december-2026",
+ "date": "DEC 15, 2026",
+ "kicker": "CONGRESS • FARM BILL",
+ "headline": [
+  "SENATE MOVES",
+  "FARM BILL"
+ ],
+ "accent_line": "83-6",
+ "hook": [
+  "The Senate voted 83-6 to take up the first five-year farm bill since 2018. The House passed it 376-43.",
+  "The deal-maker: a two-year delay before states must pay part of SNAP benefits."
+ ],
+ "cta": "The SNAP math, by the numbers →",
+ "hero_title": [
+  "Who could pay",
+  "for SNAP errors?"
+ ],
+ "hero_sub": "SNAP payment error rates, fiscal 2025. Under the 2025 law, states at 6% or higher pay a share of benefits. USDA.",
+ "data": {
+  "title": [
+   "SNAP ERROR RATES",
+   "VS. THE 6% LINE"
+  ],
+  "subtitle": "Payment error rate, fiscal 2025. States at 6% or higher would pay 5-15% of SNAP benefits.",
+  "bars": [
+   ["Alaska", 23.15, "23.2%", false],
+   ["New York", 13.18, "13.2%", false],
+   ["U.S.", 10.62, "10.6%", true],
+   ["S. Dakota", 2.47, "2.5%", false]
+  ],
+  "unit_note": "Only 9 states were under 6% in FY2025 (CBPP count).",
+  "callouts": [
+   ["2 yrs", "Farm bill delays state cost-sharing from FY2028 to FY2030"],
+   ["376-43", "House vote Dec 11. All 43 no votes were Republicans."]
+  ],
+  "source": "USDA FNS; CBPP; Agri-Pulse; Roll Call."
+ },
+ "hero_labels": ["AK", "NY", "U.S.", "SD"]
+}
