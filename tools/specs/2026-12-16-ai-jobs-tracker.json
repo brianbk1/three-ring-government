@@ -1,0 +1,39 @@
+{
+ "slug": "ai-jobs-tracker-3-7-million-openings-ai-cited-layoffs-up-160-percent-december-2026",
+ "date": "DEC 16, 2026",
+ "kicker": "WHITE HOUSE • AI & JOBS",
+ "headline": [
+  "AI JOBS",
+  "TRACKER"
+ ],
+ "accent_line": "3.7M",
+ "hook": [
+  "A new Labor Dept. and White House hub says AI is changing jobs, not erasing them.",
+  "It counts 3.7M openings tied to AI buildout. AI-cited layoffs are up 160% this year."
+ ],
+ "cta": "Both numbers, side by side →",
+ "hero_title": [
+  "Is AI taking",
+  "jobs yet?"
+ ],
+ "hero_sub": "Announced U.S. job cuts that employers attributed to AI, Jan-Nov. Challenger, Gray & Christmas.",
+ "data": {
+  "title": [
+   "AI-CITED LAYOFFS",
+   "ARE UP 160%"
+  ],
+  "subtitle": "Announced job cuts where employers cited AI. Total layoffs fell 41% over the same span.",
+  "bars": [
+   ["Jan-Nov 2025", 54694, "54,694", false],
+   ["Jan-Nov 2026", 142393, "142,393", true],
+   ["Nov 2026 alone", 20992, "20,992", false]
+  ],
+  "unit_note": "Announcements, not confirmed layoffs. Challenger counts any cut where AI is mentioned.",
+  "callouts": [
+   ["3.7M", "Openings tied to AI infrastructure since 2023, per the new hub"],
+   ["21%", "Share of all 2026 announced cuts that cited AI (Jan-Nov)"]
+  ],
+  "source": "Challenger via Outsource Accelerator, Beri; AP."
+ },
+ "hero_labels": ["2025", "2026", "Nov"]
+}
