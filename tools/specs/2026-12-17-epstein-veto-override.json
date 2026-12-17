@@ -16,13 +16,13 @@
   "The House",
   "overrode him"
  ],
- "hero_sub": "House Republican votes: for the bill, to override, our pre-vote estimate of what was needed, and January's high.",
+ "hero_sub": "House Republican votes: for the bill Dec. 1, to override Dec. 17, and on two failed overrides of other vetoes in January.",
  "data": {
   "title": [
    "THE OVERRIDE",
    "MATH"
   ],
-  "subtitle": "House Republican votes. 204 voted to override, about 3x our pre-vote estimate of the number needed.",
+  "subtitle": "House Republican votes. 208 backed the bill on Dec. 1; 204 voted to override Dec. 17.",
   "bars": [
    [
     "For bill, Dec 1",
@@ -37,19 +37,19 @@
     true
    ],
    [
-    "Needed (est.)",
-    71,
-    "~71",
-    false
-   ],
-   [
-    "Jan. high",
+    "Jan. override 1",
     35,
     "35",
     false
+   ],
+   [
+    "Jan. override 2",
+    24,
+    "24",
+    false
    ]
   ],
-  "unit_note": "Needed: our pre-vote estimate. Jan. high: most GOP votes on an earlier override.",
+  "unit_note": "Jan. 8, 2026: Republicans voting to override two other Trump vetoes. Both failed.",
   "callouts": [
    [
     "415-5",
@@ -65,7 +65,7 @@
  "hero_labels": [
   "Dec 1",
   "Dec 17",
-  "Need",
+  "Jan",
   "Jan"
  ]
 }
