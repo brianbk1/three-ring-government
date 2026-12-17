@@ -1,0 +1,45 @@
+{
+ "slug": "epstein-files-bill-becomes-law-senate-overrides-trump-veto-98-1-december-2026",
+ "date": "DEC 17, 2026",
+ "kicker": "CONGRESS • VETO OVERRIDE",
+ "headline": [
+  "EPSTEIN BILL",
+  "IS NOW LAW"
+ ],
+ "accent_line": "98-1",
+ "hook": [
+  "The Senate voted 98-1 and the House 415-5 to override Trump's veto of the second Epstein files bill.",
+  "It's the first override of his second term."
+ ],
+ "cta": "How lopsided →",
+ "hero_title": [
+  "Now it's",
+  "law"
+ ],
+ "hero_sub": "Share of votes cast for overriding: Epstein bill in the House and Senate, Dec. 17, vs. two failed House overrides in January. Two-thirds needed.",
+ "data": {
+  "title": [
+   "HOW",
+   "LOPSIDED"
+  ],
+  "subtitle": "Share of votes cast to override a Trump veto. Two-thirds is needed in each chamber.",
+  "bars": [
+   ["Senate, Dec 17", 99.0, "99.0%", true],
+   ["House, Dec 17", 98.8, "98.8%", true],
+   ["House, Jan 8 (1)", 58.4, "58.4%", false],
+   ["House, Jan 8 (2)", 55.7, "55.7%", false]
+  ],
+  "unit_note": "Jan. 8, 2026: overrides of two other Trump vetoes. Both failed. Percentages are our math.",
+  "callouts": [
+   ["98-1", "Senate vote. Tuberville (R-Ala.) was the lone no"],
+   ["1st", "Override of Trump's second term"]
+  ],
+  "source": "ABC; AP; Wash. Examiner; Fox News; CBS."
+ },
+ "hero_labels": [
+  "Senate",
+  "House",
+  "Jan",
+  "Jan"
+ ]
+}
