@@ -1,71 +1,71 @@
 {
  "slug": "trump-vetoes-epstein-files-act-ii-419-4-override-vote-december-2026",
  "date": "DEC 17, 2026",
- "kicker": "WHITE HOUSE • VETO",
+ "kicker": "CONGRESS • VETO OVERRIDE",
  "headline": [
-  "EPSTEIN BILL",
-  "VETOED"
+  "EPSTEIN VETO",
+  "OVERRIDDEN"
  ],
- "accent_line": "419-4",
+ "accent_line": "415-5",
  "hook": [
-  "Trump vetoed the second Epstein files bill minutes before it would have become law.",
-  "The House passed it 419-4. An override needs 2/3 of both chambers."
+  "The House voted 415-5 to override Trump's veto of the second Epstein files bill.",
+  "204 Republicans voted yes. The Senate votes next."
  ],
  "cta": "The override math →",
  "hero_title": [
-  "Can Congress",
-  "override him?"
+  "The House",
+  "overrode him"
  ],
- "hero_sub": "House Republican votes: for the bill, needed for an override (our estimate), and on two failed overrides in January.",
+ "hero_sub": "House Republican votes: for the bill, to override, our pre-vote estimate of what was needed, and January's high.",
  "data": {
   "title": [
    "THE OVERRIDE",
    "MATH"
   ],
-  "subtitle": "House Republican votes. If the Dec. 1 lineup returns, an override needs about 71 Republicans (our math).",
+  "subtitle": "House Republican votes. 204 voted to override, about 3x our pre-vote estimate of the number needed.",
   "bars": [
    [
-    "Voted for bill",
+    "For bill, Dec 1",
     208,
     "208",
     false
    ],
    [
-    "Needed (est.)",
-    71,
-    "~71",
+    "Override, Dec 17",
+    204,
+    "204",
     true
    ],
    [
-    "Jan. override 1",
+    "Needed (est.)",
+    71,
+    "~71",
+    false
+   ],
+   [
+    "Jan. high",
     35,
     "35",
     false
-   ],
-   [
-    "Jan. override 2",
-    24,
-    "24",
-    false
    ]
   ],
-  "unit_note": "Jan. 8, 2026 overrides of two other Trump vetoes failed. Estimate assumes 423 voting.",
+  "unit_note": "Needed: our pre-vote estimate. Jan. high: most GOP votes on an earlier override.",
   "callouts": [
    [
-    "1 of 10",
-    "Trump vetoes overridden in his first term"
+    "415-5",
+    "House override vote Dec 17. All 5 no votes were Republicans"
    ],
    [
-    "~3.5M",
-    "Pages DOJ has published, of 6M+ it identified"
+    "2/3",
+    "Senate vote needed next for the bill to become law"
    ]
   ],
-  "source": "ABC; Open; Fox News; Senate.gov."
+  "source": "Axios; PBS; Wash. Examiner; Fox News."
  },
  "hero_labels": [
-  "For",
+  "Dec 1",
+  "Dec 17",
   "Need",
-  "Jan",
   "Jan"
  ]
 }
