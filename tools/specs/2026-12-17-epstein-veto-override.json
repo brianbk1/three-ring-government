@@ -1,0 +1,71 @@
+{
+ "slug": "trump-vetoes-epstein-files-act-ii-419-4-override-vote-december-2026",
+ "date": "DEC 17, 2026",
+ "kicker": "WHITE HOUSE • VETO",
+ "headline": [
+  "EPSTEIN BILL",
+  "VETOED"
+ ],
+ "accent_line": "419-4",
+ "hook": [
+  "Trump vetoed the second Epstein files bill minutes before it would have become law.",
+  "The House passed it 419-4. An override needs 2/3 of both chambers."
+ ],
+ "cta": "The override math →",
+ "hero_title": [
+  "Can Congress",
+  "override him?"
+ ],
+ "hero_sub": "House Republican votes: for the bill, needed for an override (our estimate), and on two failed overrides in January.",
+ "data": {
+  "title": [
+   "THE OVERRIDE",
+   "MATH"
+  ],
+  "subtitle": "House Republican votes. If the Dec. 1 lineup returns, an override needs about 71 Republicans (our math).",
+  "bars": [
+   [
+    "Voted for bill",
+    208,
+    "208",
+    false
+   ],
+   [
+    "Needed (est.)",
+    71,
+    "~71",
+    true
+   ],
+   [
+    "Jan. override 1",
+    35,
+    "35",
+    false
+   ],
+   [
+    "Jan. override 2",
+    24,
+    "24",
+    false
+   ]
+  ],
+  "unit_note": "Jan. 8, 2026 overrides of two other Trump vetoes failed. Estimate assumes 423 voting.",
+  "callouts": [
+   [
+    "1 of 10",
+    "Trump vetoes overridden in his first term"
+   ],
+   [
+    "~3.5M",
+    "Pages DOJ has published, of 6M+ it identified"
+   ]
+  ],
+  "source": "ABC; Open; Fox News; Senate.gov."
+ },
+ "hero_labels": [
+  "For",
+  "Need",
+  "Jan",
+  "Jan"
+ ]
+}
