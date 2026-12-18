@@ -1,0 +1,71 @@
+{
+ "slug": "census-net-migration-negative-first-since-1954-population-growth-0-15-percent-december-2026",
+ "date": "DEC 18, 2026",
+ "kicker": "CENSUS • POPULATION",
+ "headline": [
+  "MORE LEFT",
+  "THAN CAME"
+ ],
+ "accent_line": "−28,344",
+ "hook": [
+  "Census says net international migration was −28,344 in the year to July 2026, the first negative year since 1954.",
+  "Population growth hit a record-low 0.15%."
+ ],
+ "cta": "Record-low growth →",
+ "hero_title": [
+  "Record-low",
+  "growth"
+ ],
+ "hero_sub": "U.S. population growth rate, years ending July 1: 2021 pandemic low, 2024, 2025 and 2026. Census Bureau estimates.",
+ "data": {
+  "title": [
+   "RECORD-LOW",
+   "GROWTH"
+  ],
+  "subtitle": "U.S. population growth rate, years ending July 1. Census Bureau estimates.",
+  "bars": [
+   [
+    "2021",
+    0.16,
+    "0.16%",
+    false
+   ],
+   [
+    "2024",
+    1.0,
+    "1.0%",
+    false
+   ],
+   [
+    "2025",
+    0.52,
+    "0.52%",
+    false
+   ],
+   [
+    "2026",
+    0.15,
+    "0.15%",
+    true
+   ]
+  ],
+  "unit_note": "2021 was the pandemic low. 2024 rate from Census's January 2026 release.",
+  "callouts": [
+   [
+    "−28,344",
+    "Net international migration, 2026. First negative year since 1954"
+   ],
+   [
+    "17 + D.C.",
+    "States that lost population, the most since 1945"
+   ]
+  ],
+  "source": "U.S. Census Bureau, Vintage 2025 and 2026 estimates."
+ },
+ "hero_labels": [
+  "2021",
+  "2024",
+  "2025",
+  "2026"
+ ]
+}
