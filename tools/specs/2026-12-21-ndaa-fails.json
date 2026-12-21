@@ -1,0 +1,40 @@
+{
+ "slug": "senate-blocks-ndaa-56-42-defense-bill-fails-first-time-65-years-december-2026",
+ "date": "DEC 21, 2026",
+ "kicker": "CONGRESS • DEFENSE",
+ "headline": [
+  "NO DEFENSE",
+  "BILL"
+ ],
+ "accent_line": "56–42",
+ "hook": [
+  "The Senate fell four votes short of the 60 needed to take up the $1.14 trillion NDAA.",
+  "First miss in 65 years. The fight: limits on the Iran war."
+ ],
+ "cta": "Four votes short →",
+ "hero_title": [
+  "Four votes",
+  "short"
+ ],
+ "hero_sub": "Senate yes votes to advance the defense bill (NDAA): Sept. 2025, July 2026 and Dec. 2026, against the 60 needed. Senate roll calls.",
+ "data": {
+  "title": [
+   "FOUR VOTES",
+   "SHORT"
+  ],
+  "subtitle": "Senate yes votes to advance the annual defense bill (NDAA). 60 needed.",
+  "bars": [
+   ["Sep 2025", 84, "84", false],
+   ["Jul 2026", 50, "50", false],
+   ["Dec 2026", 56, "56", true],
+   ["Needed", 60, "60", false]
+  ],
+  "unit_note": "Cloture votes. Sep 2025 was the 2026 bill; Jul and Dec were the 2027 bill.",
+  "callouts": [
+   ["$1.14T", "Authorized, about 28% above 2026 (CRS)"],
+   ["30+", "Special pays and bonuses that lapse Dec. 31"]
+  ],
+  "source": "U.S. Senate roll calls; CRS; Stars and Stripes."
+ },
+ "hero_labels": ["Sep '25", "Jul '26", "Dec '26", "Need"]
+}
