@@ -1,0 +1,64 @@
+{
+ "slug": "hhs-rule-pay-stay-at-home-parents-child-care-subsidies-12-4-billion-december-2026",
+ "date": "DEC 22, 2026",
+ "kicker": "WHITE HOUSE • CHILD CARE",
+ "headline": [
+  "PAID TO",
+  "STAY HOME?"
+ ],
+ "accent_line": "$12.4B",
+ "hook": [
+  "HHS proposes letting states use the child care fund to pay a married parent who stays home.",
+  "The program already reaches about 16% of eligible kids."
+ ],
+ "cta": "Who gains, who waits →",
+ "hero_title": [
+  "Where the",
+  "money moves"
+ ],
+ "hero_sub": "HHS estimates per year: $137.5M to parent care and $700.3M in lost wages if half of states opt in; $443.5M moved by the new citizenship check.",
+ "data": {
+  "title": [
+   "WHERE THE",
+   "MONEY MOVES"
+  ],
+  "subtitle": "HHS estimates per year, millions of dollars. Parent-care and wage figures assume half of state agencies opt in.",
+  "bars": [
+   [
+    "To parent care",
+    137.5,
+    "$137.5M",
+    false
+   ],
+   [
+    "Citizenship rule",
+    443.5,
+    "$443.5M",
+    true
+   ],
+   [
+    "Lost wages",
+    700.3,
+    "$700.3M",
+    false
+   ]
+  ],
+  "unit_note": "HHS estimates from the proposed rule's cost analysis, as reported.",
+  "callouts": [
+   [
+    "16,611",
+    "Kids HHS projects in parent care, about 1% of those served"
+   ],
+   [
+    "16%",
+    "Eligible kids the $12.4B program serves (HHS)"
+   ]
+  ],
+  "source": "Federal Register; HHS via Washington Times, Dallas Express."
+ },
+ "hero_labels": [
+  "Parent",
+  "Citizen",
+  "Wages"
+ ]
+}
