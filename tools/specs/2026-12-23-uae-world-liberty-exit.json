@@ -1,0 +1,64 @@
+{
+ "slug": "uae-royal-exits-world-liberty-financial-49-percent-stake-500-million-democratic-probes-december-2026",
+ "date": "DEC 23, 2026",
+ "kicker": "WHITE HOUSE • CRYPTO",
+ "headline": [
+  "UAE EXITS",
+  "TRUMP CRYPTO"
+ ],
+ "accent_line": "$500M",
+ "hook": [
+  "A firm backed by the UAE's national security adviser gave away its 49% stake in World Liberty Financial.",
+  "Democrats take Congress Jan. 3 and plan to investigate."
+ ],
+ "cta": "Follow the first $250M →",
+ "hero_title": [
+  "Where the",
+  "first $250M went"
+ ],
+ "hero_sub": "Upfront half of the UAE-backed firm's $500M payment for 49% of World Liberty Financial: $187M to Trump family entities (WSJ, as reported).",
+ "data": {
+  "title": [
+   "WHERE THE",
+   "FIRST $250M WENT"
+  ],
+  "subtitle": "Upfront half of Aryam's $500M payment for 49% of World Liberty Financial, millions of dollars.",
+  "bars": [
+   [
+    "Trump family",
+    187,
+    "$187M",
+    true
+   ],
+   [
+    "Other insiders",
+    31,
+    "$31M+",
+    false
+   ],
+   [
+    "Not itemized",
+    32,
+    "~$32M",
+    false
+   ]
+  ],
+  "unit_note": "Per WSJ reporting. Recipients of the $31M disputed; remainder is our math.",
+  "callouts": [
+   [
+    "~$1.2B",
+    "Crypto income Trump reported for 2025 (AP)"
+   ],
+   [
+    "-98%",
+    "WLFI token vs. its peak (CoinGecko)"
+   ]
+  ],
+  "source": "WSJ via The Block, Cointelegraph; AP; Decrypt."
+ },
+ "hero_labels": [
+  "Trump",
+  "Insiders",
+  "Unlisted"
+ ]
+}
