@@ -1,0 +1,40 @@
+{
+ "slug": "fisa-court-fbi-section-702-untracked-searches-ruling-released-after-333-88-73-25-votes-december-2026",
+ "date": "DEC 23, 2026",
+ "kicker": "COURTS • SURVEILLANCE",
+ "headline": [
+  "FBI SEARCHES",
+  "WENT UNTRACKED"
+ ],
+ "accent_line": "333–88 · 73–25",
+ "hook": [
+  "A secret court found FBI tools ran searches of Americans' data the bureau didn't count.",
+  "Congress renewed the program before the ruling came out."
+ ],
+ "cta": "See the search numbers →",
+ "hero_title": [
+  "FBI searches of",
+  "Americans' 702 data"
+ ],
+ "hero_sub": "Down 99.8% since 2021 but up 34% in 2025 (ODNI). A court now says some filtered searches were never tracked.",
+ "data": {
+  "title": [
+   "FBI SEARCHES OF",
+   "AMERICANS' DATA"
+  ],
+  "subtitle": "FBI searches of Section 702 data using an American's identifier, per ODNI reporting year.",
+  "bars": [
+   ["2021", 3394053, "~3.39M", false],
+   ["2022", 204000, "~204K", false],
+   ["2024", 5518, "5,518", false],
+   ["2025", 7413, "7,413", true]
+  ],
+  "unit_note": "2021–22: years ending Nov. Untracked filter searches not included; count redacted.",
+  "callouts": [
+   ["+34%", "FBI searches in 2025 vs. 2024 (ODNI)"],
+   ["333–88", "House vote to extend 702, before the ruling was public"]
+  ],
+  "source": "ODNI transparency reports; UPI; CBS; Nextgov; Daily Caller."
+ },
+ "hero_labels": ["2021", "2022", "2024", "2025"]
+}
