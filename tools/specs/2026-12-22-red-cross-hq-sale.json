@@ -1,0 +1,71 @@
+{
+ "slug": "gsa-red-cross-headquarters-sale-trump-library-25-million-111-million-assessed-december-2026",
+ "date": "DEC 22, 2026",
+ "kicker": "WHITE HOUSE • FEDERAL PROPERTY",
+ "headline": [
+  "RED CROSS",
+  "HQ SOLD?"
+ ],
+ "accent_line": "$25M",
+ "hook": [
+  "The government agreed to sell the Red Cross headquarters, across from the White House, to Trump's library foundation.",
+  "D.C. assesses the block at $111 million."
+ ],
+ "cta": "Four prices, one block →",
+ "hero_title": [
+  "Four prices,",
+  "one block"
+ ],
+ "hero_sub": "Red Cross HQ: $17.2M appraisal (per an official), $25M sale price, $111M D.C. assessment, experts up to $200M (as reported).",
+ "data": {
+  "title": [
+   "FOUR PRICES,",
+   "ONE BLOCK"
+  ],
+  "subtitle": "Values for the Red Cross headquarters complex, millions of dollars.",
+  "bars": [
+   [
+    "Appraisal*",
+    17.2,
+    "$17.2M",
+    false
+   ],
+   [
+    "Sale price",
+    25,
+    "$25M",
+    true
+   ],
+   [
+    "D.C. assessed",
+    111,
+    "$111M",
+    false
+   ],
+   [
+    "Experts, high*",
+    200,
+    "$200M",
+    false
+   ]
+  ],
+  "unit_note": "*Appraisal per an official, not released. Experts: $100M–$200M range, as reported.",
+  "callouts": [
+   [
+    "23%",
+    "Sale price as a share of D.C.'s 2027 assessment (our math)"
+   ],
+   [
+    "90 days",
+    "Until close, about 2 days after the Mar. 19 funding deadline"
+   ]
+  ],
+  "source": "GSA, D.C. OTR via ABC News; WaPo experts via IBTimes UK."
+ },
+ "hero_labels": [
+  "Appr.",
+  "Sale",
+  "D.C.",
+  "Experts"
+ ]
+}
