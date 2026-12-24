@@ -1,0 +1,84 @@
+# Posts each new story's two Instagram slides as a carousel, with the first caption in its
+# caption file, once the site has deployed them. Setup: docs in .github/INSTAGRAM.md.
+name: Post to Instagram
+on:
+  push:
+    branches: [main]
+    paths: ["public/blog/assets/*-ig-1.png"]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Slug of a post already on main to share now (for example a post from before setup)"
+        required: true
+concurrency:
+  group: instagram-post
+  cancel-in-progress: false
+permissions:
+  contents: write
+env:
+  ASSETS: public/blog/assets
+  SITE_ASSETS: https://www.downthemiddle.ai/blog/assets
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Find new slides
+        id: find
+        env:
+          INPUT_SLUG: ${{ inputs.slug }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$INPUT_SLUG" ]; then
+            slugs=$(printf '%s' "$INPUT_SLUG" | tr -cd 'a-z0-9-')
+          else
+            base="$BEFORE"; git cat-file -e "$base^{commit}" 2>/dev/null || base=HEAD~1
+            slugs=$(git diff --diff-filter=A --name-only "$base" HEAD -- "$ASSETS" | sed -n "s#^$ASSETS/\([a-z0-9-]*\)-ig-1\.png\$#\1#p" | tr '\n' ' ')
+          fi
+          echo "slugs=$slugs" >> "$GITHUB_OUTPUT"
+          echo "Slugs: ${slugs:-none}"
+      - name: Check setup
+        id: setup
+        if: steps.find.outputs.slugs != ''
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ]; then
+            echo "::notice::The IG_ACCESS_TOKEN secret isn't set yet, so nothing was posted. See .github/INSTAGRAM.md."
+            echo "ready=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Make JPEG copies and deploy them
+        if: steps.setup.outputs.ready == 'yes'
+        env:
+          SLUGS: ${{ steps.find.outputs.slugs }}
+        run: |
+          pip install --quiet pillow
+          python3 .github/scripts/ig_post.py jpegs "$ASSETS" $SLUGS
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$ASSETS"/*-ig-*.jpg
+          if ! git diff --cached --quiet; then
+            git commit -m "Instagram: JPEG copies of slides for $SLUGS"
+            git pull --rebase --quiet origin main && git push origin HEAD:main
+          fi
+      - name: Post to Instagram
+        if: steps.setup.outputs.ready == 'yes'
+        env:
+          SLUGS: ${{ steps.find.outputs.slugs }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+        run: python3 .github/scripts/ig_post.py post "$ASSETS" "$SITE_ASSETS" $SLUGS
+      - name: Record what was posted
+        if: always() && steps.setup.outputs.ready == 'yes'
+        run: |
+          git add "$ASSETS"/*-ig-posted.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Instagram: record posted slides"
+            git pull --rebase --quiet origin main && git push origin HEAD:main
+          fi
