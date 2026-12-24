@@ -16,7 +16,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          IG_USERNAME: ${{ vars.IG_USERNAME || 'downthemiddle.ai' }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}
         run: |
           if [ -z "$IG_ACCESS_TOKEN" ]; then echo "::notice::IG_ACCESS_TOKEN isn't set yet; nothing to check."; exit 0; fi
