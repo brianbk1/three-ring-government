@@ -8,23 +8,28 @@ When a new post's slides (`public/blog/assets/<slug>-ig-1.png` and `-ig-2.png`) 
 3. posts them as one carousel, with the first caption in `<slug>-caption.txt` (the part above `---` or `SHORT`, without its label line);
 4. commits `<slug>-ig-posted.json` with the post's link, so the same slides are never posted twice.
 
-Until the `IG_ACCESS_TOKEN` secret is set, the workflow does nothing.
+Until the `IG_ACCESS_TOKEN` secret is set, the workflow does nothing. **Check Instagram token** runs
+every Monday and fails (GitHub emails you) if the token stops working.
 
 ## One-time setup
 
-1. **Instagram account:** it must be a professional account (Business or Creator). No Facebook Page is needed.
-2. **Meta app:** at developers.facebook.com, create an app with the Instagram use case (one app can serve several of your Instagram accounts).
-   Open **Instagram > API setup with Instagram business login**, add your Instagram account, and click **Generate token** next to it.
-   Allow publishing (`instagram_business_basic` and `instagram_business_content_publish`). Copy the token. It lasts 60 days.
-   Your own accounts only need Standard Access, so no App Review.
-3. **GitHub secret:** in this repo, **Settings > Secrets and variables > Actions > New repository secret**,
-   name `IG_ACCESS_TOKEN`, value the token.
-4. **Token renewal:** create a fine-grained personal access token at github.com/settings/personal-access-tokens,
-   with access to this repository only and the **Secrets: Read and write** permission. Save it as the secret `SECRETS_PAT`.
-   The **Refresh Instagram token** workflow then renews the Instagram token every Monday. Without it, the token expires after 60 days.
-5. **Test:** **Actions > Post to Instagram > Run workflow**, and enter the slug of a post that is already on `main`.
+It uses Meta's Instagram API with Unified Login (graph.facebook.com), which new Meta apps get.
 
-Optional: the secret `IG_USER_ID` (otherwise looked up from the token) and the variable `IG_API_VERSION` (default `v26.0`).
+1. **Instagram account:** a professional account (Business or Creator). No Facebook Page is needed.
+2. **Meta app** (one app can serve several accounts): at developers.facebook.com, create an app with the
+   **Manage messaging & content on Instagram** use case, owned by your business portfolio.
+3. **Configuration:** **Use cases > Customize > API setup with Unified login > Create new configuration.**
+   Keep the system-user token that never expires, choose the Instagram account(s), and make sure
+   `instagram_basic` and `instagram_content_publish` are included. Save an HTTPS redirect URL, such as the site's home page.
+4. **Token:** in **Generate access tokens** on the same page, click **Add account**, accept the tester invite in
+   Instagram on the web (**Settings > Website permissions > Apps and websites > Tester invites**), then click
+   **Generate token**. It is shown only once, so copy it straight into the next step.
+5. **GitHub secret:** **Settings > Secrets and variables > Actions > New repository secret**, name `IG_ACCESS_TOKEN`.
+   If the token can reach more than one Instagram account, also add a **variable** `IG_USERNAME` with this site's handle.
+6. **Test:** **Actions > Check Instagram token > Run workflow** (it shows which account it will post as), then
+   **Actions > Post to Instagram > Run workflow** with the slug of a post that is already on `main`.
+
+Optional: the secret `IG_USER_ID` and the variable `IG_API_VERSION` (default `v26.0`).
 
 ## If something goes wrong
 
