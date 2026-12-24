@@ -19,8 +19,10 @@ IG_GRAPH_HOST (default https://graph.facebook.com), WAIT_MINUTES (default 20).
 """
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
-HOST = os.environ.get("IG_GRAPH_HOST") or "https://graph.facebook.com"
-HOST = HOST.rstrip("/")
+FB_HOST, IG_HOST = "https://graph.facebook.com", "https://graph.instagram.com"
+# Unified Login tokens use graph.facebook.com; Instagram Login tokens use graph.instagram.com.
+# If IG_GRAPH_HOST isn't set, account_id() tries both and keeps the one that works.
+HOST = (os.environ.get("IG_GRAPH_HOST") or FB_HOST).rstrip("/")
 VERSION = os.environ.get("IG_API_VERSION") or "v26.0"
 MAX_CAPTION = 2200
 
@@ -75,7 +77,11 @@ def make_jpegs(assets, slug):
     return made
 
 
-def api(method, path, **params):
+class ApiError(Exception):
+    pass
+
+
+def api(method, path, soft=False, **params):
     params["access_token"] = os.environ["IG_ACCESS_TOKEN"]
     url = f"{HOST}/{VERSION}/{path.lstrip('/')}"
     data = None
@@ -90,14 +96,41 @@ def api(method, path, **params):
     except urllib.error.HTTPError as e:
         body = e.read().decode(errors="replace")
         body = body.replace(os.environ["IG_ACCESS_TOKEN"], "***")
-        sys.exit(f"Instagram API {method} {path} failed: HTTP {e.code} {body}")
+        msg = f"Instagram API {method} {HOST}/{path} failed: HTTP {e.code} {body}"
+        if soft:
+            raise ApiError(msg)
+        sys.exit(msg)
+    except urllib.error.URLError as e:
+        msg = f"Instagram API {method} {HOST}/{path} failed: {e.reason}"
+        if soft:
+            raise ApiError(msg)
+        sys.exit(msg)
 
 
 def account_id():
     """The Instagram account this token can publish to (Unified Login token: /me is the system user)."""
-    accts = api("GET", "me/assigned_instagram_accounts", fields="id,username").get("data", [])
+    global HOST
+    hosts = [HOST] if os.environ.get("IG_GRAPH_HOST") else [FB_HOST, IG_HOST]
+    accts, errors = None, []
+    for h in hosts:
+        HOST = h.rstrip("/")
+        try:
+            if HOST == IG_HOST:  # Instagram Login token: /me is the Instagram account
+                me = api("GET", "me", soft=True, fields="user_id,username")
+                accts = [{"id": me.get("user_id") or me.get("id"), "username": me.get("username", "")}]
+            else:  # Unified Login token: /me is the system user
+                accts = api("GET", "me/assigned_instagram_accounts", soft=True, fields="id,username").get("data", [])
+            break
+        except ApiError as e:
+            errors.append(str(e))
+    if accts is None:
+        sys.exit("The token didn't work:\n" + "\n".join(errors))
+    log(f"API host: {HOST}")
     want = (os.environ.get("IG_USERNAME") or "").lstrip("@").lower()
-    if want:
+    want_id = os.environ.get("IG_USER_ID") or ""
+    if want_id:
+        accts = [a for a in accts if str(a.get("id")) == want_id]
+    elif want:
         accts = [a for a in accts if a.get("username", "").lower() == want]
     if len(accts) != 1:
         names = ", ".join("@" + a.get("username", "?") for a in accts) or "none"
@@ -142,7 +175,7 @@ def post(assets, site_assets, slug):
         log(f"{slug}: already posted ({marker}), skipping")
         return False
     caption = caption_for(assets, slug)
-    user = os.environ.get("IG_USER_ID") or account_id()
+    user = account_id()
     urls = [f"{site_assets.rstrip('/')}/{slug}-ig-{n}.jpg" for n in (1, 2)]
     for u in urls:
         wait_live(u, int(os.environ.get("WAIT_MINUTES", "20")))
@@ -178,7 +211,7 @@ def main():
     elif cmd == "check":
         if not os.environ.get("IG_ACCESS_TOKEN"):
             sys.exit("IG_ACCESS_TOKEN is not set")
-        log(f"token works; account id {os.environ.get('IG_USER_ID') or account_id()}")
+        log(f"token works; account id {account_id()}")
     elif cmd == "caption":
         print(caption_for(assets, sys.argv[3]))
     elif cmd == "post":
