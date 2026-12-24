@@ -1,0 +1,23 @@
+# Every Monday, checks that the Instagram token still works, so a revoked token is caught
+# before a post is missed. GitHub emails you if it fails. Setup: .github/INSTAGRAM.md.
+name: Check Instagram token
+on:
+  schedule:
+    - cron: "41 15 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the token
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ]; then echo "::notice::IG_ACCESS_TOKEN isn't set yet; nothing to check."; exit 0; fi
+          python3 .github/scripts/ig_post.py check .

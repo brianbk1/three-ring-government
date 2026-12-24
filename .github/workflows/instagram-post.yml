@@ -72,6 +72,7 @@ jobs:
           SLUGS: ${{ steps.find.outputs.slugs }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}
         run: python3 .github/scripts/ig_post.py post "$ASSETS" "$SITE_ASSETS" $SLUGS
       - name: Record what was posted

@@ -12,12 +12,15 @@ Commands:
   ig_post.py jpegs  <assets_dir> <slug>...        make missing JPEGs, print the paths made
   ig_post.py post   <assets_dir> <site_assets_url> <slug>...
   ig_post.py caption <assets_dir> <slug>          print the caption that would be posted
-Env for post: IG_ACCESS_TOKEN, optional IG_USER_ID (looked up from the token if unset), optional IG_API_VERSION (default v26.0),
-IG_GRAPH_HOST (default https://graph.instagram.com), WAIT_MINUTES (default 20).
+  ig_post.py check   <assets_dir>                 check the token and which account it posts to
+Env for post: IG_ACCESS_TOKEN (a Unified Login token from the Meta app), optional IG_USERNAME or
+IG_USER_ID (which account, if the token has several), IG_API_VERSION (default v26.0),
+IG_GRAPH_HOST (default https://graph.facebook.com), WAIT_MINUTES (default 20).
 """
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
-HOST = os.environ.get("IG_GRAPH_HOST", "https://graph.instagram.com").rstrip("/")
+HOST = os.environ.get("IG_GRAPH_HOST") or "https://graph.facebook.com"
+HOST = HOST.rstrip("/")
 VERSION = os.environ.get("IG_API_VERSION") or "v26.0"
 MAX_CAPTION = 2200
 
@@ -90,6 +93,20 @@ def api(method, path, **params):
         sys.exit(f"Instagram API {method} {path} failed: HTTP {e.code} {body}")
 
 
+def account_id():
+    """The Instagram account this token can publish to (Unified Login token: /me is the system user)."""
+    accts = api("GET", "me/assigned_instagram_accounts", fields="id,username").get("data", [])
+    want = (os.environ.get("IG_USERNAME") or "").lstrip("@").lower()
+    if want:
+        accts = [a for a in accts if a.get("username", "").lower() == want]
+    if len(accts) != 1:
+        names = ", ".join("@" + a.get("username", "?") for a in accts) or "none"
+        sys.exit(f"Need exactly one Instagram account for this token, found: {names}. "
+                 "Set the IG_USERNAME variable (or IG_USER_ID secret) to choose.")
+    log(f"posting as @{accts[0].get('username')}")
+    return accts[0]["id"]
+
+
 def wait_live(url, minutes):
     deadline = time.time() + minutes * 60
     while True:
@@ -125,7 +142,7 @@ def post(assets, site_assets, slug):
         log(f"{slug}: already posted ({marker}), skipping")
         return False
     caption = caption_for(assets, slug)
-    user = os.environ.get("IG_USER_ID") or api("GET", "me", fields="user_id,username")["user_id"]
+    user = os.environ.get("IG_USER_ID") or account_id()
     urls = [f"{site_assets.rstrip('/')}/{slug}-ig-{n}.jpg" for n in (1, 2)]
     for u in urls:
         wait_live(u, int(os.environ.get("WAIT_MINUTES", "20")))
@@ -151,13 +168,17 @@ def post(assets, site_assets, slug):
 
 
 def main():
-    if len(sys.argv) < 4:
+    if len(sys.argv) < 3:
         sys.exit(__doc__)
     cmd, assets = sys.argv[1], sys.argv[2]
     if cmd == "jpegs":
         for slug in sys.argv[3:]:
             for p in make_jpegs(assets, slug):
                 print(p)
+    elif cmd == "check":
+        if not os.environ.get("IG_ACCESS_TOKEN"):
+            sys.exit("IG_ACCESS_TOKEN is not set")
+        log(f"token works; account id {os.environ.get('IG_USER_ID') or account_id()}")
     elif cmd == "caption":
         print(caption_for(assets, sys.argv[3]))
     elif cmd == "post":
