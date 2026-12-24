@@ -1,0 +1,71 @@
+{
+ "slug": "trump-will-sign-chip-export-controls-bill-331-0-china-cap-50-percent-december-2026",
+ "date": "DEC 24, 2026",
+ "kicker": "WHITE HOUSE • CONGRESS",
+ "headline": [
+  "HE'LL SIGN",
+  "THE CHIP BILL"
+ ],
+ "accent_line": "331–0",
+ "hook": [
+  "Trump says he won't veto the AI chip export bill, despite warning it could spark a trade war.",
+  "It bars licenses for China's top chips and caps the rest at half of U.S. sales."
+ ],
+ "cta": "See what's in it →",
+ "hero_title": [
+  "331 to 0",
+  "on AI chips"
+ ],
+ "hero_sub": "House vote on the Export Controls Modernization Act, Dec. 21. The Senate passed it unanimously. Trump says he'll sign; his deadline is Jan. 1.",
+ "data": {
+  "title": [
+   "NOBODY",
+   "VOTED NO"
+  ],
+  "subtitle": "House vote on S. 6088, the Export Controls Modernization Act, Dec. 21, 2026.",
+  "bars": [
+   [
+    "GOP yes",
+    166,
+    "166",
+    false
+   ],
+   [
+    "Dem yes",
+    165,
+    "165",
+    false
+   ],
+   [
+    "No",
+    0,
+    "0",
+    true
+   ],
+   [
+    "Not voting",
+    101,
+    "101",
+    false
+   ]
+  ],
+  "unit_note": "Senate passed it Dec. 20 by unanimous consent (no roll call).",
+  "callouts": [
+   [
+    "50%",
+    "Cap on licensed chip shipments to China vs. U.S. sales"
+   ],
+   [
+    "$1.2M",
+    "New maximum civil fine, up from $300,000"
+   ]
+  ],
+  "source": "Bill text (govinfo); ABC News; The Blaze; Axios."
+ },
+ "hero_labels": [
+  "GOP",
+  "Dem",
+  "No",
+  "Absent"
+ ]
+}
