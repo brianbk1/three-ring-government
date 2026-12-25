@@ -92,13 +92,16 @@ def slide_data(s,out):
     d.rounded_rectangle([70,top,W-70,top+ch],18,fill=WHITE,outline=RULE,width=2)
     bars=D["bars"]; n=len(bars); mx=max(b[1] for b in bars)
     pl=110; pr=W-110; base=top+ch-96; ph=ch-176
+    if any("\n" in b[0] for b in bars): base-=26; ph-=26  # room for two-line labels
     bw=(pr-pl)/n*0.62; step=(pr-pl)/n
     for i,b in enumerate(bars):
         lab,v,disp=b[0],b[1],b[2]; hi=len(b)>3 and b[3]
         x=pl+i*step+(step-bw)/2; h=max(6,v/mx*ph)
         d.rounded_rectangle([x,base-h,x+bw,base],8,fill=RED if hi else NAVY)
         d.text((x+bw/2,base-h-14),disp,font=font("xb",28),fill=RED if hi else INK,anchor="ms")
-        d.text((x+bw/2,base+36),lab,font=font("sb",22),fill=GREY,anchor="ms")
+        labs=lab.split("\n")  # a "\n" in a label wraps it onto a second line
+        for j,ln in enumerate(labs):
+            d.text((x+bw/2,base+(36 if len(labs)==1 else 31)+j*25),ln,font=font("sb",22),fill=GREY,anchor="ms")
     d.line([pl-10,base,pr+10,base],fill=RULE,width=2)
     d.text((W/2,top+ch-20),D["unit_note"],font=font("r",19),fill=GREY,anchor="ms")
     y=top+ch+30

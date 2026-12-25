@@ -4,46 +4,46 @@
  "kicker": "HEALTH CARE • MEDICAID",
  "headline": [
   "MEDICAID WORK",
-  "RULES START JAN. 1"
+  "RULES: 30 + D.C."
  ],
- "accent_line": "12 WON'T WAIT",
+ "accent_line": "DELAY CUTOFFS",
  "hook": [
-  "30 states and D.C. took a federal offer to hold off on cutoffs until July 1.",
-  "In Nebraska, 92% of renewal losses came from unanswered paperwork."
+  "As of Dec. 11, 30 states and D.C. chose to hold off on coverage cutoffs until July 1, while still screening who complies.",
+  "Alaska got a separate exemption. Arizona's earliest start is April 1."
  ],
- "cta": "See the state-by-state numbers →",
+ "cta": "See how the rules vary by state →",
  "hero_title": [
   "Medicaid work rules:",
-  "who's waiting"
+  "how states differ"
  ],
- "hero_sub": "States + D.C. taking CMS's six-month pause on cutoffs, vs. those enforcing Jan. 1. CBO: the work rule adds 5.3M uninsured by 2034.",
+ "hero_sub": "Dec. 11 snapshot: 30 states + D.C. took CMS's pause on coverage cutoffs; 12 declined; Alaska has a separate exemption through June 30.",
  "data": {
   "title": [
-   "WHO'S PAUSING",
+   "WHO'S DELAYING",
    "THE CUTOFFS"
   ],
-  "subtitle": "Expansion states + D.C., by choice on the six-month option.",
+  "subtitle": "Expansion states + D.C., as of the Dec. 11 opt-in deadline.",
   "bars": [
    [
-    "Pausing to July 1",
+    "Hold-harmless\npause",
     31,
     "30 + DC",
     false
    ],
    [
-    "Enforcing Jan. 1",
+    "Declined\nDec. 11 pause",
     12,
     "12",
     true
    ],
    [
-    "No announcement",
+    "Separate exemption\nthrough June 30",
     1,
-    "1 (AK)",
+    "AK",
     false
    ]
   ],
-  "unit_note": "Tally as of Dec. 11 opt-in deadline (NACo). Arizona later moved its start to April 1.",
+  "unit_note": "Dated snapshot, not a count of states enforcing. Start dates vary; Arizona's is no earlier than April 1.",
   "callouts": [
    [
     "5.3M",
@@ -54,11 +54,11 @@
     "Nebraska renewal losses from no response (KFF)"
    ]
   ],
-  "source": "NACo; CBO via Georgetown CCF; KFF analysis of Nebraska data."
+  "source": "NACo (Dec. 11 tally); Alaska DOH; AHCCCS; CBO via Georgetown CCF; KFF."
  },
  "hero_labels": [
   "Pause",
-  "Enforce",
+  "Declined",
   "AK"
  ]
 }
