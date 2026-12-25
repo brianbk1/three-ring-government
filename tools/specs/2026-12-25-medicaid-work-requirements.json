@@ -1,0 +1,64 @@
+{
+ "slug": "medicaid-work-requirements-start-jan-1-30-states-pause-cutoffs-12-enforce-december-2026",
+ "date": "DEC 25, 2026",
+ "kicker": "HEALTH CARE • MEDICAID",
+ "headline": [
+  "MEDICAID WORK",
+  "RULES START JAN. 1"
+ ],
+ "accent_line": "12 WON'T WAIT",
+ "hook": [
+  "30 states and D.C. took a federal offer to hold off on cutoffs until July 1.",
+  "In Nebraska, 92% of renewal losses came from unanswered paperwork."
+ ],
+ "cta": "See the state-by-state numbers →",
+ "hero_title": [
+  "Medicaid work rules:",
+  "who's waiting"
+ ],
+ "hero_sub": "States + D.C. taking CMS's six-month pause on cutoffs, vs. those enforcing Jan. 1. CBO: the work rule adds 5.3M uninsured by 2034.",
+ "data": {
+  "title": [
+   "WHO'S PAUSING",
+   "THE CUTOFFS"
+  ],
+  "subtitle": "Expansion states + D.C., by choice on the six-month option.",
+  "bars": [
+   [
+    "Pausing to July 1",
+    31,
+    "30 + DC",
+    false
+   ],
+   [
+    "Enforcing Jan. 1",
+    12,
+    "12",
+    true
+   ],
+   [
+    "No announcement",
+    1,
+    "1 (AK)",
+    false
+   ]
+  ],
+  "unit_note": "Tally as of Dec. 11 opt-in deadline (NACo). Arizona later moved its start to April 1.",
+  "callouts": [
+   [
+    "5.3M",
+    "More uninsured by 2034 from the work rule alone (CBO)"
+   ],
+   [
+    "92%",
+    "Nebraska renewal losses from no response (KFF)"
+   ]
+  ],
+  "source": "NACo; CBO via Georgetown CCF; KFF analysis of Nebraska data."
+ },
+ "hero_labels": [
+  "Pause",
+  "Enforce",
+  "AK"
+ ]
+}
