@@ -1,0 +1,40 @@
+{
+ "slug": "trump-weighs-cuba-strikes-decision-in-weeks-cuba-oil-22000-barrels-december-2026",
+ "date": "DEC 25, 2026",
+ "kicker": "WHITE HOUSE • CUBA",
+ "headline": [
+  "CUBA STRIKE",
+  "DECISION IN WEEKS"
+ ],
+ "accent_line": "22K–24K BBL/DAY",
+ "hook": [
+  "Trump says he'll decide on military action against Cuba within a couple of weeks.",
+  "He says Cuba \"doesn't have oil.\" EIA says it pumps 22,000 to 24,000 barrels a day."
+ ],
+ "cta": "Check the oil numbers →",
+ "hero_title": [
+  "Cuba's oil:",
+  "some, not enough"
+ ],
+ "hero_sub": "Thousands of barrels a day. Cuba pumps 22K–24K (EIA est.), while Venezuela holds about 2,400 times Cuba's reserves.",
+ "data": {
+  "title": [
+   "CUBA'S OIL,",
+   "BY THE BARREL"
+  ],
+  "subtitle": "Thousands of barrels a day, by source and estimate.",
+  "bars": [
+   ["Crude (EIA)", 23, "22–24K", true],
+   ["Output (UH est.)", 40, "~40K", false],
+   ["Imports '25", 37.5, "~37.5K", false],
+   ["U.S. fuel", 15, "~15K", false]
+  ],
+  "unit_note": "EIA: Jan–Aug 2026. UH = Univ. of Havana, H1. U.S. fuel: Aug–Sep. Imports: our math.",
+  "callouts": [
+   ["~2,400×", "Venezuela's proven oil reserves vs. Cuba's (EIA)"],
+   ["−85%", "CBP encounters with Cubans, FY2025 vs. FY2024"]
+  ],
+  "source": "EIA & Univ. of Havana via PolitiFact; S&P Global; CBP via CubaHeadlines."
+ },
+ "hero_labels": ["EIA", "UH", "Imp.", "U.S."]
+}
