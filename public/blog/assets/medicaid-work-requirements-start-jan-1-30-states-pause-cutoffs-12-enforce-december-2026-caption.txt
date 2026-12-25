@@ -1,14 +1,14 @@
 DATA-FIRST
 
-🏥 Medicaid's work requirement starts Jan. 1, but what happens next depends on your state.
+🏥 Medicaid's work requirement starts rolling out Jan. 1, but the timing depends on your state.
 
-Under the 2025 budget law, adults 19 to 64 in the expansion group must show 80 hours a month of work, school, training or service, unless exempt. CMS offered states a six-month pause on coverage cutoffs. Most took it. Twelve didn't.
+Under the 2025 budget law, many adults 19 to 64 covered through Medicaid expansion must show 80 hours a month of work, volunteering, training or school, or earn at least $580 a month, or attend school half-time, unless exempt. CMS let states hold off on coverage cutoffs until July while they keep screening for compliance.
 
 The data says…
-🗺️ 30 states and D.C. are pausing cutoffs until July 1; 12 states are enforcing now. (NACo)
+🗺️ As of the Dec. 11 deadline, 30 states and D.C. chose that pause and 12 declined it. Start dates still vary. (NACo)
+🏔️ Alaska got a separate CMS exemption delaying the rule through June 30; Arizona says its earliest start is April 1. (state agencies)
 📄 In Nebraska, the first state to enforce, 92% of renewal coverage losses came from unanswered verification requests. (KFF)
 📉 CBO projects the work rule adds 5.3M uninsured by 2034 and saves $326B in federal Medicaid spending over 10 years.
-⚖️ Who already works? 44% of childless, non-disabled adults on Medicaid worked 80+ hours (AEI); 53% in expansion states (KFF).
 
 Swipe for the numbers ➡️ Full story, charts and sources: link in bio.
 
@@ -17,7 +17,7 @@ Swipe for the numbers ➡️ Full story, charts and sources: link in bio.
 
 SHORT
 
-🏥 Medicaid work rules start Jan. 1. 30 states and D.C. are pausing cutoffs until July; 12 states aren't waiting.
-In Nebraska, 92% of renewal losses were unanswered paperwork. (KFF)
+🏥 Medicaid work rules start rolling out Jan. 1. As of Dec. 11, 30 states and D.C. chose to delay coverage cutoffs until July; 12 declined.
+Alaska has a separate exemption; Arizona's earliest start is April 1.
 
 #DownTheMiddle #Medicaid #HealthCare #WorkRequirements #NonpartisanNews
