@@ -6,61 +6,61 @@
   "THE 32-HOUR DAY,",
   "EXPLAINED"
  ],
- "accent_line": "13+ HRS OF MEDIA",
+ "accent_line": "NOT EXTRA HOURS",
  "hook": [
   "A WSJ column says multitasking gives us a \"32-hour day.\"",
-  "It counts overlapping screen time in full. Here's what the numbers and the research show."
+  "It adds up overlapping activities, like listening to a podcast while you cook. Here's what the numbers show."
  ],
  "cta": "Check the math →",
  "hero_title": [
   "The 32-hour day,",
   "explained"
  ],
- "hero_sub": "Hours a day, Activate 2027 outlook. Tech & media time is counted in full even when it overlaps, so the total passes 24.",
+ "hero_sub": "Activate's 2025 U.S. Attention Clock, average adult. Overlapping activities are each counted, so the day totals 32h 25m.",
  "data": {
   "title": [
    "HOW 24 HOURS",
    "BECOMES 32"
   ],
-  "subtitle": "Hours a day, Activate's 2027 outlook. Overlap counted in full.",
+  "subtitle": "Activate's 2025 U.S. Attention Clock, avg. adult, hrs:min.",
   "bars": [
    [
     "Tech &\nmedia",
-    13.4,
-    "13.4",
+    13.416666666666666,
+    "13:25",
     true
    ],
    [
-    "Everything\nelse",
-    7.3,
-    "7.3",
+    "Other\nnon-work",
+    7.316666666666666,
+    "7:19",
     false
    ],
    [
     "Sleep",
-    6.7,
-    "6.7",
+    6.65,
+    "6:39",
     false
    ],
    [
     "Work",
-    5.1,
-    "5.1",
+    5.05,
+    "5:03",
     false
    ]
   ],
-  "unit_note": "Total ≈ 32.4 hrs, via 42courses' summary. Activate's release didn't disclose sample or methods.",
+  "unit_note": "Overlapping activities total 32:25 (parts sum to 32:26 due to rounding).",
   "callouts": [
    [
-    "21 min",
-    "Daily generative AI use now; 37 by 2030 (Activate)"
+    "21→37 min",
+    "Daily gen AI use excl. search: 2026 est. → 2030 forecast"
    ],
    [
     "8",
     "People in the study behind the 'as bad as drunk' claim"
    ]
   ],
-  "source": "Activate via 42courses & Fortune; Glenn Wilson via ScienceBlogs."
+  "source": "Activate Technology & Media Outlook 2027; Glenn Wilson via ScienceBlogs."
  },
  "hero_labels": [
   "Media",
