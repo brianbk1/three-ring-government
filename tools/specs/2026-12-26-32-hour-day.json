@@ -1,0 +1,71 @@
+{
+ "slug": "32-hour-day-multitasking-13-5-hours-tech-media-what-evidence-shows-december-2026",
+ "date": "DEC 26, 2026",
+ "kicker": "MEDIA LITERACY • TECH",
+ "headline": [
+  "THE 32-HOUR DAY,",
+  "EXPLAINED"
+ ],
+ "accent_line": "13+ HRS OF MEDIA",
+ "hook": [
+  "A WSJ column says multitasking gives us a \"32-hour day.\"",
+  "It counts overlapping screen time in full. Here's what the numbers and the research show."
+ ],
+ "cta": "Check the math →",
+ "hero_title": [
+  "The 32-hour day,",
+  "explained"
+ ],
+ "hero_sub": "Hours a day, Activate 2027 outlook. Tech & media time is counted in full even when it overlaps, so the total passes 24.",
+ "data": {
+  "title": [
+   "HOW 24 HOURS",
+   "BECOMES 32"
+  ],
+  "subtitle": "Hours a day, Activate's 2027 outlook. Overlap counted in full.",
+  "bars": [
+   [
+    "Tech &\nmedia",
+    13.4,
+    "13.4",
+    true
+   ],
+   [
+    "Everything\nelse",
+    7.3,
+    "7.3",
+    false
+   ],
+   [
+    "Sleep",
+    6.7,
+    "6.7",
+    false
+   ],
+   [
+    "Work",
+    5.1,
+    "5.1",
+    false
+   ]
+  ],
+  "unit_note": "Total ≈ 32.4 hrs, via 42courses' summary. Activate's release didn't disclose sample or methods.",
+  "callouts": [
+   [
+    "21 min",
+    "Daily generative AI use now; 37 by 2030 (Activate)"
+   ],
+   [
+    "8",
+    "People in the study behind the 'as bad as drunk' claim"
+   ]
+  ],
+  "source": "Activate via 42courses & Fortune; Glenn Wilson via ScienceBlogs."
+ },
+ "hero_labels": [
+  "Media",
+  "Other",
+  "Sleep",
+  "Work"
+ ]
+}
