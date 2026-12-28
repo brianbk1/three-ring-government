@@ -24,17 +24,48 @@
   ],
   "subtitle": "Economist/YouGov polls, % who supported using force.",
   "bars": [
-   ["GOP:\nIran", 58, "58%", false],
-   ["GOP:\nCuba", 36, "36%", true],
-   ["All:\nIran", 27, "27%", false],
-   ["All:\nCuba", 17, "17%", true]
+   [
+    "GOP:\nIran",
+    58,
+    "58%",
+    false
+   ],
+   [
+    "GOP:\nCuba",
+    36,
+    "36%",
+    true
+   ],
+   [
+    "All:\nIran",
+    27,
+    "27%",
+    false
+   ],
+   [
+    "All:\nCuba",
+    17,
+    "17%",
+    true
+   ]
   ],
   "unit_note": "Iran: Feb 20–23. Cuba: Dec 18–21, force to \"take control.\" Wording differed.",
   "callouts": [
-   ["52%", "disapprove of the strikes (YouGov, Dec. 28)"],
-   ["68%", "wanted Congress to authorize force in Cuba"]
+   [
+    "52%",
+    "disapprove of the strikes (YouGov, Dec. 28)"
+   ],
+   [
+    "68%",
+    "said Trump should first seek authorization from Congress"
+   ]
   ],
-  "source": "Economist/YouGov via Newsweek; YouGov daily question, Dec. 28."
+  "source": "Economist/YouGov, Dec. 18–21 (via Newsweek, YouGov); YouGov daily, Dec. 28."
  },
- "hero_labels": ["R·Iran", "R·Cuba", "Iran", "Cuba"]
+ "hero_labels": [
+  "R·Iran",
+  "R·Cuba",
+  "Iran",
+  "Cuba"
+ ]
 }
