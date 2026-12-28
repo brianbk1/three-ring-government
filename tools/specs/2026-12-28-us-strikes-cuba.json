@@ -1,0 +1,40 @@
+{
+ "slug": "us-strikes-cuba-havana-shipyard-32-bombs-52-percent-disapprove-december-2026",
+ "date": "DEC 28, 2026",
+ "kicker": "WHITE HOUSE • CUBA",
+ "headline": [
+  "U.S. STRIKES",
+  "HAVANA"
+ ],
+ "accent_line": "52% DISAPPROVE",
+ "hook": [
+  "F-35s hit a Havana shipyard. Trump says 32 bombs destroyed Cuba's attack drones.",
+  "Cuba reports one injured. A first-day YouGov poll: 26% approve, 52% disapprove."
+ ],
+ "cta": "See the numbers →",
+ "hero_title": [
+  "Support for force:",
+  "Iran vs. Cuba"
+ ],
+ "hero_sub": "Economist/YouGov. Republicans (R) backed force on Iran at 58% in Feb.; 36% backed taking control of Cuba in Dec. All adults: 27% vs. 17%.",
+ "data": {
+  "title": [
+   "SUPPORT FOR",
+   "MILITARY FORCE"
+  ],
+  "subtitle": "Economist/YouGov polls, % who supported using force.",
+  "bars": [
+   ["GOP:\nIran", 58, "58%", false],
+   ["GOP:\nCuba", 36, "36%", true],
+   ["All:\nIran", 27, "27%", false],
+   ["All:\nCuba", 17, "17%", true]
+  ],
+  "unit_note": "Iran: Feb 20–23. Cuba: Dec 18–21, force to \"take control.\" Wording differed.",
+  "callouts": [
+   ["52%", "disapprove of the strikes (YouGov, Dec. 28)"],
+   ["68%", "wanted Congress to authorize force in Cuba"]
+  ],
+  "source": "Economist/YouGov via Newsweek; YouGov daily question, Dec. 28."
+ },
+ "hero_labels": ["R·Iran", "R·Cuba", "Iran", "Cuba"]
+}
