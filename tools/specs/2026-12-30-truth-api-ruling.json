@@ -1,0 +1,64 @@
+{
+ "slug": "judge-trump-truth-social-early-access-100000-a-month-likely-unconstitutional-december-2026",
+ "date": "DEC 30, 2026",
+ "kicker": "THE COURTS • TRUTH SOCIAL",
+ "headline": [
+  "TRUMP'S POSTS,",
+  "SOLD EARLY"
+ ],
+ "accent_line": "$100K A MONTH",
+ "hook": [
+  "A federal judge says selling traders early access to Trump's Truth Social posts is likely unconstitutional.",
+  "The head start: up to 50 milliseconds, by the government's own count."
+ ],
+ "cta": "See the numbers →",
+ "hero_title": [
+  "What Truth API",
+  "could bring in"
+ ],
+ "hero_sub": "Trump Media's total sales, Jan.–Sept. 2026: $5.5M. At reported prices, 12 subscribers would pay an estimated $8.6M–$14.4M a year.",
+ "data": {
+  "title": [
+   "ONE FEED VS.",
+   "THE WHOLE COMPANY"
+  ],
+  "subtitle": "Millions of dollars. Truth API bars are estimates.",
+  "bars": [
+   [
+    "TMTG sales\n9 mo. 2026",
+    5.5,
+    "$5.5M",
+    false
+   ],
+   [
+    "12 subs at\n$60K/mo*",
+    8.64,
+    "$8.6M*",
+    true
+   ],
+   [
+    "12 subs at\n$100K/mo*",
+    14.4,
+    "$14.4M*",
+    true
+   ]
+  ],
+  "unit_note": "*Our annual estimates from reported prices and Time's 12+ subscriber report.",
+  "callouts": [
+   [
+    "50 ms",
+    "most head start a subscriber gets, per the government's brief"
+   ],
+   [
+    "~19x",
+    "Trump Media subscription revenue, Q3 vs. a year earlier"
+   ]
+  ],
+  "source": "TMTG 10-Q, Courthouse News, Time, Fortune, court filings."
+ },
+ "hero_labels": [
+  "TMTG",
+  "$60K*",
+  "$100K*"
+ ]
+}
