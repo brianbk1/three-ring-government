@@ -1,0 +1,31 @@
+{
+ "slug": "ncpc-new-years-eve-vote-trump-dc-projects-1100-comments-8-4-to-6-6-december-2026",
+ "date": "DEC 31, 2026",
+ "kicker": "THE WHITE HOUSE • D.C. PROJECTS",
+ "headline": ["TRUMP'S D.C.", "PROJECTS, VOTED"],
+ "accent_line": "ON NEW YEAR'S EVE",
+ "hook": [
+  "A federal planning panel is voting on four Trump projects for Washington, from a golf course to painting the EEOB white.",
+  "Three days later, two of its 12 seats pass to Democrats."
+ ],
+ "cta": "See the numbers →",
+ "hero_title": ["The planning", "panel's seat math"],
+ "hero_sub": "Trump-aligned seats vs. the rest on the 12-member commission: 8–4 today, a projected 6–6 from Jan. 3. Tie votes fail.",
+ "data": {
+  "title": ["WHY THE VOTE", "IS TODAY"],
+  "subtitle": "Seats on the 12-member planning commission. Jan. bars are a projection.",
+  "bars": [
+   ["Trump-aligned\ntoday", 8, "8", true],
+   ["D.C.\ntoday", 4, "4", false],
+   ["Trump-aligned\nJan. 3*", 6, "6", true],
+   ["D.C. + Dems\nJan. 3*", 6, "6", false]
+  ],
+  "unit_note": "*Projection: assumes new Democratic committee chairs vote with D.C. Ties fail.",
+  "callouts": [
+   ["1,100+", "public comments filed before the Dec. 31 meeting"],
+   ["15 → 51", "months golf course would close: Trump vs. court testimony"]
+  ],
+  "source": "AP, Spectrum News, City Cast DC, Golfweek, NBC Washington."
+ },
+ "hero_labels": ["8 now", "4 now", "6 Jan.*", "6 Jan.*"]
+}
