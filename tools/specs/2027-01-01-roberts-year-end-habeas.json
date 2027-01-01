@@ -1,0 +1,30 @@
+{
+ "slug": "roberts-year-end-report-detainee-habeas-petitions-2305-to-80415-january-2027",
+ "date": "JAN 1, 2027",
+ "kicker": "THE COURTS • YEAR-END REPORT",
+ "headline": ["ROBERTS' REPORT,", "BY THE NUMBERS"],
+ "accent_line": "HABEAS UP 35X",
+ "hook": [
+  "The chief justice's year-end report asks the branches for \"mutual respect.\"",
+  "Its appendix shows immigration detainees' habeas cases up 35-fold in a year."
+ ],
+ "cta": "See the numbers →",
+ "hero_title": ["One filing type", "took over the docket"],
+ "hero_sub": "Habeas petitions from immigration detainees in federal district courts: 2,305 in FY2025, 80,415 in FY2026. Other prisoner petitions: 49,264.",
+ "data": {
+  "title": ["THE FLOOD IN", "ONE CHART"],
+  "subtitle": "Federal district court filings, fiscal years ending Sept. 30.",
+  "bars": [
+   ["Detainee\nhabeas FY25", 2305, "2,305", false],
+   ["Detainee\nhabeas FY26", 80415, "80,415", true],
+   ["All other prisoner\npetitions FY26", 49264, "49,264", false]
+  ],
+  "unit_note": "Other petitions = 129,679 total minus 80,415 detainee habeas.",
+  "callouts": [
+   ["+177%", "civil cases with the U.S. as defendant, to 128,467"],
+   ["21%", "of all district civil cases were detainee habeas"]
+  ],
+  "source": "2026 Year-End Report on the Federal Judiciary, appendix."
+ },
+ "hero_labels": ["FY25", "FY26", "Other"]
+}
